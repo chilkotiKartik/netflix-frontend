@@ -1,62 +1,49 @@
-Netflix Clone (Frontend)
+<div align="center">
 
-A responsive Netflix UI clone developed by Kartik Chilkoti, focusing on recreating the Netflix user interface using modern web technologies.
-🔥 Features
+# 🎬 Netflix UI Clone (`netflix-frontend`)
 
-    Fully responsive design for seamless viewing on mobile, tablet, and desktop.
-    Dynamic sections like Trending, Top Picks, and Genres.
-    Hover effects on movie thumbnails for an interactive feel.
-    Styled with a focus on UI/UX similar to Netflix.
+**Responsive streaming interface built with React 18, Vite, React Router 6, Zustand, and Tailwind CSS.**
 
-💻 Tech Stack
+[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Zustand](https://img.shields.io/badge/State-Zustand-443E38?style=flat-square)](https://zustand-demo.pmnd.rs/)
+[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 
-    HTML5
-    CSS3 (with animations and transitions)
-    JavaScript (ES6+)
-    React.js (optional if used)
-Installation
+</div>
 
-    Clone this repository:
+---
 
-git clone https://github.com/kartik-chilkoti/netflix-clone.git  
+## ✨ Features
 
-Navigate to the project directory:
+- **Streaming Hero & Content Rows:** Featured banner with Trending, Top Picks, and Genre carousels.
+- **Interactive Hover Previews:** Smooth thumbnail hover transitions and responsive card grids.
+- **Client-Side Routing & State:** Navigation with `react-router-dom` and lightweight global state via `zustand`.
+- **Responsive Layout:** Tailored for desktop, tablet, and mobile viewports.
 
-cd netflix-clone  
+## 🚀 Getting Started
 
-If you're using React, install dependencies:
+```bash
+git clone https://github.com/chilkotikartik/netflix-frontend.git
+cd netflix-frontend/project
+npm install
+npm run dev
+```
 
-npm install  
+Production build:
 
-Start the development server (for React projects):
+```bash
+npm run build
+```
 
-    npm start  
+## 📂 Project Structure
 
-Or, simply open the index.html in your browser for a static version.
-🎨 Design Inspirations
-
-    The layout is inspired by the original Netflix website.
-    Follows the dark mode aesthetic for an immersive experience.
-
-📂 Folder Structure
-
-Netflix-Clone/
-├── assets/          # Images, icons, and other media  
-├── css/             # Styling files  
-├── js/              # JavaScript files  
-├── index.html       # Main HTML file  
-├── README.md        # Project documentation  
-
-🙌 Credits
-
-    Developed by Kartik Chilkoti.
-    Inspired by Netflix.
-    Icons and images are for educational purposes only.
-
-📧 Contact
-
-For queries, suggestions, or collaborations, reach out to me at:
-
-GitHub: https://github.com/kartik-chilkoti
-
-Let me know if you need assistance with specific sections or more advanced features!
+```text
+.
+├── LICENSE
+└── project/
+    ├── src/                # Components, pages, and Zustand store
+    ├── index.html
+    ├── package.json        # netflix-clone (React, Vite, Zustand, Tailwind)
+    └── tailwind.config.js
+```
